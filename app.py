@@ -82,6 +82,10 @@ st.write(
     "would add a date-range filter."
 )
 
+st.write(
+    "These UFO visualizations use a different dataset and different plots from my HW5 Bigfoot visualizations, so I did not reuse their data or plots."
+)
+
 # Validation passed: data loaded, yearly totals matched, and selecting CA updated both charts.
 assert len(df) > 0
 assert df["country"].eq("us").all()
